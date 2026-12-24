@@ -154,7 +154,7 @@ Q.nationalism = 52;
 // socialism vs capitalism
 Q.socialism = 48;
 // support for reunification vs separation
-Q.reunification = 93
+Q.reunification = 93;
 // pro-republic vs anti-republic
 Q.pro_republic = 51;
 
@@ -520,8 +520,8 @@ Q.housing_minister = 'None';
 Q.housing_minister_party = 'Unaffiliated';
 Q.displaced_persons_minister = 'None';
 Q.displaced_persons_minister_party = 'Unaffiliated';
-Q.all-german_affairs_minister = 'None';
-Q.all-german_affairs_minister_party = 'Unaffiliated';
+Q.all_german_affairs_minister = 'None';
+Q.all_german_affairs_minister_party = 'Unaffiliated';
 
 // Events: what has occurred?
 Q.panzerkreuzer_seen = 0;
