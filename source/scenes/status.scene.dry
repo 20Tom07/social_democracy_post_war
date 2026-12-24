@@ -37,23 +37,18 @@ Chancellor: [+ chancellor +] ([+ chancellor_party +])
 
 Reichstag composition:
 
-# 1928: 30, 1930: 25, 1932: 22
-{!<span class="tooltip-text" title="Social Democratic Party of Germany">SPD</span>!}: [+ spd_r +]%
+{!<span class="tooltip-text" title="Sozialdemokratische Partei Deutschlands / Social Democratic Party of Germany">SPD</span>!}: [+ spd_r +]%
 [? if sapd_formed and sapd_r > 0: SAPD: [+ sapd_r +]% ?]
 [? if srpd_formed and srpd_r > 0: SRPD: [+ srpd_r +]% ?]
-# 1928: 15, 1930: 15, 1932: 
-{!<span class="tooltip-text" title="Center Party + Bavarian People's Party">Z + BVP</span>!}: [+ z_r +]%
-# 1928: 10, 1930: 13
-{!<span class="tooltip-text" title="Communist Party of Germany">KPD</span>!}: [+ kpd_r +]%
-# 1928: 5, 1930: 4 (as DstP)
-{!<span class="tooltip-text" title="German Democratic Party">!}[? if not ddp_name: DDP?][? if ddp_name != 0 : [+ ddp_name +]?]{!</span>!}: [+ ddp_r +]%
-# 1928: 9, 1930: 5
-{!<span class="tooltip-text" title="German People's Party">DVP</span>!}: [+ dvp_r +]%
-# 1928: 14, 1930: 7
-{!<span class="tooltip-text" title="German National People's Party">DNVP</span>!}: [+ dnvp_r +]%
-# 1928: 3, 1930: 18
-{!<span class="tooltip-text" title="National-Socialist German Worker's Party (Nazis)">NSDAP</span>!}: [+ nsdap_r +]%
-# 1928: 9, 1930: 10
+{!<span class="tooltip-text" title="Christlich Demokratische Union Deutschlands + Christlich-Soziale Union in Bayern / Christian Democratic Union of Germany + Christian Social Union in Bavaria">CDU+CSU</span>!}: [+ cdu_r +]%
+{!<span class="tooltip-text" title="Freie Demokratische Partei / Free Democratic Party">FDP</span>!}: [+ fdp_r +]%
+{!<span class="tooltip-text" title="Kommunistische Partei Deutschlands / Communist Party of Germany">KPD</span>!}: [+ kpd_r +]%
+{!<span class="tooltip-text" title="Bayernpartei / Bavaria Party">BP</span>!}: [+ bp_r +]%
+{!<span class="tooltip-text" title="Deutsche Partei / German Party">DP</span>!}: [+ dp_r +]%
+{!<span class="tooltip-text" title="Deutsche Zentrumspartei / German Centre Party">Z</span>!}: [+ z_r +]%
+{!<span class="tooltip-text" title="Wirtschaftliche Aufbau-Vereinigung / Economic Reconstruction Union">WAV</span>!}: [+ wav_r +]%
+{!<span class="tooltip-text" title="Deutsche Rechtspartei / German Right Party">DRP</span>!}: [+ drp_r +]%
+{!<span class="tooltip-text" title="Südschleswigscher Wählerverband / South Schleswig Voters' Association">SSW</span>!}: [+ ssw_r +]%
 Others: [+ other_r +]%
 
 [? if spd_in_government = 1 : Budget: [+ budget +] ?]
@@ -77,30 +72,29 @@ Economic growth: [+ economic_growth_2 +]%
 = Inter-party Relations
 
 
-{!<span class="tooltip-text" title="Center Party">Z</span>!}: [+ z_relation : relationships +]
+{!<span class="tooltip-text" title="Christlich Demokratische Union Deutschlands + Christlich-Soziale Union in Bayern / Christian Democratic Union of Germany + Christian Social Union in Bavaria">CDU+CSU</span>!}: [+ cdu_relation : relationships +]
 
-{!<span class="tooltip-text" title="German Democratic Party">!}[? if not ddp_name: DDP?][? if ddp_name != 0 : [+ ddp_name +]?]{!</span>!}: [+ ddp_relation : relationships +]
+{!<span class="tooltip-text" title="Freie Demokratische Partei / Free Democratic Party">FDP</span>!}: [+ fdp_relation : relationships +]
 
-{!<span class="tooltip-text" title="German People's Party">DVP</span>!}: [+ dvp_relation : relationships +]
+{!<span class="tooltip-text" title="Kommunistische Partei Deutschlands / Communist Party of Germany">KPD</span>!}: [+ kpd_relation : relationships +]
 
-{!<span class="tooltip-text" title="Communist Party of Germany">KPD</span>!}: [+ kpd_relation : relationships +]
+{!<span class="tooltip-text" title="Bayernpartei / Bavaria Party">BP</span>!}: [+ bp_relation : relationships +]
 
-{!<span class="tooltip-text" title="German National People's Party">DNVP</span>!}: [+ dnvp_relation : relationships +]
+{!<span class="tooltip-text" title="Deutsche Partei / German Party">DP</span>!}: [+ dp_relation : relationships +]
 
-{!<span class="tooltip-text" title="National-Socialist German Worker's Party (Nazis)">NSDAP</span>!}: [+ nsdap_relation : relationships +]
+{!<span class="tooltip-text" title="Deutsche Zentrumspartei / German Centre Party">Z</span>!}: [+ z_relation : relationships +]
+
+{!<span class="tooltip-text" title="Wirtschaftliche Aufbau-Vereinigung / Economic Reconstruction Union">WAV</span>!}: [+ wav_relation : relationships +]
+
+{!<span class="tooltip-text" title="Deutsche Rechtspartei / German Right Party">DRP</span>!}: [+ drp_relation : relationships +]
+
+{!<span class="tooltip-text" title="Südschleswigscher Wählerverband / South Schleswig Voters' Association">SSW</span>!}: [+ ssw_relation : relationships +]
 
 = Internal Factions of the SPD
 
-{!<span class="tooltip-text" title="The Left is interested in radical, transformative policies and cooperation with the KPD.">Left</span>!} strength: [+ left_strength : strength +], dissent: [+ left_dissent : dissent +]
+{!<span class="tooltip-text" title="The Left is interested in transformative policies as well as decreasing reliance on NATO with their sights set on the East.">Left</span>!} strength: [+ left_strength : strength +], dissent: [+ left_dissent : dissent +]
 
-{!<span class="tooltip-text" title="The Center is a faction of Center Marxists, between reform and revolution.">Center</span>!} strength: [+ center_strength : strength +], dissent: [+ center_dissent : dissent +]
-
-{!<span class="tooltip-text" title="Labor's goal is economic reform and benefits for organized workers.">Labor</span>!} strength: [+ labor_strength : strength +], dissent: [+ labor_dissent : dissent +]
-
-{!<span class="tooltip-text" title="Reformists are pragmatic participants in government, and seek to expand the welfare state and defend democracy.">Reformist</span>!} strength: [+ reformist_strength : strength +], dissent: [+ reformist_dissent : dissent +]
-
-[? if neorevisionism > 0 : Neorevisionist strength: [+ neorevisionist_strength : strength +], dissent: [+ neorevisionist_dissent : dissent +] ?]
-
+{!<span class="tooltip-text" title="The Center is interested in expanding the parties voter spectrum and increasing relations with the West.">Center</span>!} strength: [+ center_strength : strength +], dissent: [+ center_dissent : dissent +]
 
 @paramilitaries
 on-arrival: {!
@@ -118,41 +112,20 @@ if (Q.sa_strength) {
 }
 !}
 
-= Paramilitaries
-
-{!<span class="tooltip-text" title="The Reichsbanner Schwarz-Rot-Gold is a popular organization for defending democracy, mostly affiliated with the SPD.">Reichsbanner</span>!} Strength: [+ rb_strength_2 +] thousand
-
-Reichsbanner Militarization: [+ rb_militancy : militancy +]
-
-{!<span class="tooltip-text" title="The RFB (Rotfrontkämpferbund) is a communist group associated with the KPD.">RFB</span>!} Strength: [+ rfb_strength_2 +] thousand
-
-RFB Militarization: [+ rfb_militancy : militancy +]
-
-{!<span class="tooltip-text" title="The Stahlhelm is a right-wing organization of war veterans associated with the DNVP.">Stahlhelm</span>!} Strength: [+ sh_strength_2 +] thousand
-
-Stahlhelm Militarization: [+ sh_militancy : militancy +]
-
-{!<span class="tooltip-text" title="The SA (Sturmabteilung) is the Nazi paramilitary.">SA</span>!} Strength: [+ sa_strength_2 +] thousand
-
-SA Militarization: [+ sa_militancy : militancy +]
-
 = Official military/paramilitaries
 
-Reichswehr: [+ reichswehr_strength +] thousand troops.
+{!<span class="tooltip-text" title="After the atrocities in Europe at the hand of the Wehrmacht, Germany's army has been abolished">Bundeswehr</span>!}: [+ bundeswehr_strength +] thousand troops.
 
-Reichswehr Loyalty: [+ reichswehr_loyalty : loyalty +]
+{!<span class="tooltip-text" title="After the atrocities in Europe at the hand of the Wehrmacht, Germany's army has been abolished">Bundeswehr</span>!} Loyalty: [+ bundeswehr_loyalty : loyalty +]
 
-Prussian police: [+ prussian_police_strength +] thousand members.
-
-Prussian police loyalty: [+ prussian_police_loyalty : loyalty +]
-
-[? if spd_in_government : Interior police loyalty: [+ interior_police_loyalty : loyalty +] ?]
+[? if spd_in_government : {!<span class="tooltip-text" title="After the abuse of the system by the Nazis, a federal police force has been abolished in favor of one run by the Bundesländer">Landespolizei</span>!} loyalty: [+ landespolizei_loyalty : loyalty +] ?]
 
 @polls
 on-arrival: {!
 Q.pro_republic_disp = Math.round(Q.pro_republic);
 Q.nationalism_disp = Math.round(Q.nationalism);
 Q.socialism_disp = Math.round(Q.socialism);
+Q.reunification_disp = Math.round(Q.reunification);
 !}
 
 = Projected election results
@@ -165,32 +138,50 @@ SPD: [+ spd_votes +]%
 
 [? if srpd_formed: SRPD: [+ srpd_votes +]% ?]
 
-Z + BVP: [+ z_votes +]%
+CDU: [+ cdu_votes +]%
+
+FPD: [+ fpd_votes +]%
 
 KPD: [+ kpd_votes +]%
 
-[? if not ddp_name: DDP?][? if ddp_name != 0 : [+ ddp_name +]?]: [+ ddp_votes +]%
+BP: [+ bp_votes +]%
 
-DVP: [+ dvp_votes +]%
+DP: [+ dp_votes +]%
 
-DNVP: [+ dnvp_votes +]%
+Z: [+ z_votes +]%
 
-NSDAP: [+ nsdap_votes +]%
+WAV: [+ wav_votes +]%
+
+DRP: [+ drp_votes +]%
+
+SSW: [+ ssw_votes +]%
 
 Others: [+ other_votes +]%
 
 **Detailed results for each demographic**
 
-Workers: SPD: [+ workers_spd_display +]%, Z: [+ workers_z_display +]%, KPD: [+ workers_kpd_display +]%, [? if not ddp_name: DDP?][? if ddp_name != 0 : [+ ddp_name +]?]: [+ workers_ddp_display +]%, DVP: [+ workers_dvp_display +]%; DNVP: [+ workers_dnvp_display +]%, NSDAP: [+ workers_nsdap_display +]%, Others: [+ workers_other_display +]% [? if sapd_formed: SAPD: [+ workers_sapd_display +]% ?][? if srpd_formed: SRPD: [+ workers_srpd_display +]% ?]
+Workers: SPD: [+ workers_spd_display +]%, CDU: [+ workers_cdu_display +]%, FPD: [+ workers_fpd_display +]%, KPD: [+ workers_kpd_display +]%,, BP: [+ workers_bp_display +]%; DP: [+ workers_dp_display +]%, Z: [+ workers_z_display +]%, WAV: [+ workers_wav_display +]%, DRP: [+ workers_drp_display +]%, SSW: [+ workers_ssw_display +]%, Others: [+ workers_other_display +]% 
 
-New Middle Class: SPD: [+ new_middle_spd_display +]%, Z: [+ new_middle_z_display +]%, KPD: [+ new_middle_kpd_display +]%, [? if not ddp_name: DDP?][? if ddp_name != 0 : [+ ddp_name +]?]: [+ new_middle_ddp_display +]%, DVP: [+ new_middle_dvp_display +]%; DNVP: [+ new_middle_dnvp_display +]%, NSDAP: [+ new_middle_nsdap_display +]%, Others: [+ new_middle_other_display +]% [? if sapd_formed: SAPD: [+ new_middle_sapd_display +]% ?] [? if srpd_formed: SRPD: [+ new_middle_srpd_display +]% ?]
+New Middle Class: SPD: [+ new_middle_spd_display +]%, CDU: [+ new_middle_cdu_display +]%, FPD: [+ new_middle_fpd_display +]%, KPD: [+ new_middle_kpd_display +]%,, BP: [+ new_middle_bp_display +]%; DP: [+ new_middle_dp_display +]%, Z: [+ new_middle_z_display +]%, WAV: [+ new_middle_wav_display +]%, DRP: [+ new_middle_drp_display +]%, SSW: [+ new_middle_ssw_display +]%, Others: [+ new_middle_other_display +]% 
 
-Old Middle Class: SPD: [+ old_middle_spd_display +]%, Z: [+ old_middle_z_display +]%, KPD: [+ old_middle_kpd_display +]%, [? if not ddp_name: DDP?][? if ddp_name != 0 : [+ ddp_name +]?]: [+ old_middle_ddp_display +]%, DVP: [+ old_middle_dvp_display +]%; DNVP: [+ old_middle_dnvp_display +]%, NSDAP: [+ old_middle_nsdap_display +]%, Others: [+ old_middle_other_display +]% [? if sapd_formed: SAPD: [+ old_middle_sapd_display +]% ?] [? if srpd_formed: SRPD: [+ old_middle_srpd_display +]% ?]
+Old Middle Class: SPD: [+ old_middle_spd_display +]%, CDU: [+ old_middle_cdu_display +]%, FPD: [+ old_middle_fpd_display +]%, KPD: [+ old_middle_kpd_display +]%,, BP: [+ old_middle_bp_display +]%; DP: [+ old_middle_dp_display +]%, Z: [+ old_middle_z_display +]%, WAV: [+ old_middle_wav_display +]%, DRP: [+ old_middle_drp_display +]%, SSW: [+ old_middle_ssw_display +]%, Others: [+ old_middle_other_display +]% 
 
-Rural: SPD: [+ rural_spd_display +]%, Z: [+ rural_z_display +]%, KPD: [+ rural_kpd_display +]%, [? if not ddp_name: DDP?][? if ddp_name != 0 : [+ ddp_name +]?]: [+ rural_ddp_display +]%, DVP: [+ rural_dvp_display +]%; DNVP: [+ rural_dnvp_display +]%, NSDAP: [+ rural_nsdap_display +]%, Others: [+ rural_other_display +]% [? if sapd_formed: SAPD: [+ rural_sapd_display +]% ?] [? if srpd_formed: SRPD: [+ rural_srpd_display +]% ?]
+Rural: SPD: [+ rural_spd_display +]%, CDU: [+ rural_cdu_display +]%, FPD: [+ rural_fpd_display +]%, KPD: [+ rural_kpd_display +]%,, BP: [+ rural_bp_display +]%; DP: [+ rural_dp_display +]%, Z: [+ rural_z_display +]%, WAV: [+ rural_wav_display +]%, DRP: [+ rural_drp_display +]%, SSW: [+ rural_ssw_display +]%, Others: [+ rural_other_display +]% 
 
-Unemployed: SPD: [+ unemployed_spd_display +]%, Z: [+ unemployed_z_display +]%, KPD: [+ unemployed_kpd_display +]%, [? if not ddp_name: DDP?][? if ddp_name != 0 : [+ ddp_name +]?]: [+ unemployed_ddp_display +]%, DVP: [+ unemployed_dvp_display +]%; DNVP: [+ unemployed_dnvp_display +]%, NSDAP: [+ unemployed_nsdap_display +]%, Others: [+ unemployed_other_display +]% [? if sapd_formed: SAPD: [+ unemployed_sapd_display +]% ?] [? if srpd_formed: SRPD: [+ unemployed_srpd_display +]% ?]
+Unemployed: SPD: [+ unemployed_spd_display +]%, CDU: [+ unemployed_cdu_display +]%, FPD: [+ unemployed_fpd_display +]%, KPD: [+ unemployed_kpd_display +]%,, BP: [+ unemployed_bp_display +]%; DP: [+ unemployed_dp_display +]%, Z: [+ unemployed_z_display +]%, WAV: [+ unemployed_wav_display +]%, DRP: [+ unemployed_drp_display +]%, SSW: [+ unemployed_ssw_display +]%, Others: [+ unemployed_other_display +]%
 
-Catholics: SPD: [+ catholics_spd_display +]%, Z: [+ catholics_z_display +]%, KPD: [+ catholics_kpd_display +]%, [? if not ddp_name: DDP?][? if ddp_name != 0 : [+ ddp_name +]?]: [+ catholics_ddp_display +]%, DVP: [+ catholics_dvp_display +]%; DNVP: [+ catholics_dnvp_display +]%, NSDAP: [+ catholics_nsdap_display +]%, Others: [+ catholics_other_display +]% [? if sapd_formed: SAPD: [+ catholics_sapd_display +]% ?] [? if srpd_formed: SRPD: [+ catholics_srpd_display +]% ?]
+Catholics: SPD: [+ catholics_spd_display +]%, CDU: [+ catholics_cdu_display +]%, FPD: [+ catholics_fpd_display +]%, KPD: [+ catholics_kpd_display +]%,, BP: [+ catholics_bp_display +]%; DP: [+ catholics_dp_display +]%, Z: [+ catholics_z_display +]%, WAV: [+ catholics_wav_display +]%, DRP: [+ catholics_drp_display +]%, SSW: [+ catholics_ssw_display +]%, Others: [+ catholics_other_display +]% 
+
+Protestants: SPD: [+ protestants_spd_display +]%, CDU: [+ protestants_cdu_display +]%, FPD: [+ protestants_fpd_display +]%, KPD: [+ protestants_kpd_display +]%,, BP: [+ protestants_bp_display +]%; DP: [+ protestants_dp_display +]%, Z: [+ protestants_z_display +]%, WAV: [+ protestants_wav_display +]%, DRP: [+ protestants_drp_display +]%, SSW: [+ protestants_ssw_display +]%, Others: [+ protestants_other_display +]% 
+
+Expellees: SPD: [+ expellees_spd_display +]%, CDU: [+ expellees_cdu_display +]%, FPD: [+ expellees_fpd_display +]%, KPD: [+ expellees_kpd_display +]%,, BP: [+ expellees_bp_display +]%; DP: [+ expellees_dp_display +]%, Z: [+ expellees_z_display +]%, WAV: [+ expellees_wav_display +]%, DRP: [+ expellees_drp_display +]%, SSW: [+ expellees_ssw_display +]%, Others: [+ expellees_other_display +]% 
+
+Returnees: SPD: [+ returnees_spd_display +]%, CDU: [+ returnees_cdu_display +]%, FPD: [+ returnees_fpd_display +]%, KPD: [+ returnees_kpd_display +]%,, BP: [+ returnees_bp_display +]%; DP: [+ returnees_dp_display +]%, Z: [+ returnees_z_display +]%, WAV: [+ returnees_wav_display +]%, DRP: [+ returnees_drp_display +]%, SSW: [+ returnees_ssw_display +]%, Others: [+ returnees_other_display +]% 
+
+Support for Nationalism: [+ nationalism_disp +]%
+
+Support for Socialism: [+ socialism_disp +]%
+
+Support for Reunification: [+ reunification_disp +]%
 
 Support for the Republic: [+ pro_republic_disp +]%
