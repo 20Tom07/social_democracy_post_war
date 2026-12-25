@@ -112,7 +112,7 @@ if (Q.sa_strength) {
 }
 !}
 
-= Official military/paramilitaries
+= Official military
 
 {!<span class="tooltip-text" title="After the atrocities in Europe at the hand of the Wehrmacht, Germany's army has been abolished">Bundeswehr</span>!}: [+ bundeswehr_strength +] thousand troops.
 
