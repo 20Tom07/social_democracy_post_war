@@ -5,7 +5,7 @@ go-to: menu
 
 = The Library
 
-Herein contains relevant information about the government and politics of the German republic.
+Herein contains relevant information about the government and politics of the Bundesrepublik.
 
 @menu
 
@@ -23,18 +23,22 @@ Herein contains relevant information about the government and politics of the Ge
 @government
 go-to: menu
 
-The German Republic, called by some of our detractors as the "Weimar Republic", is a parliamentary republic with a somewhat weak president and a strong parliament, called the Reichstag. The Reichstag is responsible for governing, while the President has a largely ceremonial role but also has some important governing responsibilities.
+The Federal Republic of Germany (Bundesrepublik Deutschland), sometimes simply going by the name of "West Germany", is a federal parliamentary republic with a weak president acting as a figurehead and a strong parliament, called the Bundestag. The Bundestag and the Chancellor is responsible for governing, while the President has a largely ceremonial role.
 
-The Reichstag is elected based on a proportional representation system, giving parties seats roughly proportional to their vote share in each electoral district. The Reichstag then elects the Chancellor and the cabinet by a majority vote, who are responsible for government. A majority vote-of-no-confidence can remove the current government.
+The Bundestag is elected based on a mixed-member proportional representation system, giving the people two votes, one for their single-seat constituency and one for the list of a political party. The Bundestag then elects the Chancellor and the cabinet by a majority vote, who are responsible for government. A majority vote-of-no-confidence can remove the current government, yet this no-confidence-motion is required to be constructive.
 
-The President is elected by a national direct vote, in two rounds. The second round is used if the first round does not result in a majority for one candidate; the candidate who receives a plurality in the second round becomes president (there is no obligation for weaker candidates to drop out). The role of the president is mostly to represent Germany, but he also has some crucial governing powers. The president and chancellor can together use emergency decrees to govern, bypassing the Reichstag. The president can also appoint or remove a chancellor when a parliamentary majority is unable to be established, and can thus influence the formation of a government.
+The Bundesrat is the constitutional body representing each state, resembling a type of upper house. The Bundesrat can only be elected via various local/state elections. It is however, not a parliamentary chamber but acts as an assembly of delegations subject to an imperative mandate.
 
-Germany is divided into a number of states, each of which have their own governments with some responsibilities. By far the largest and most important state is Prussia.
+The Chancellor is the head of government, similarly to a Prime Minister, who is elected every four years by the Bundestag. Chancellors lead their coalition in the Bundestag and can only be removed through a constructive no-confidence-vote in the parliament. Chancellors do not have term limits.
+
+The President is indirectly elected by a Federal Convention, which consists of both the Bundestag and state electors. The President acts as a figurehead with only minor political function, being able to give directions around general political debates. The role of the President is largely to represent Germany abroad. The position also leads restrained reserve powers as well as being able to veto laws the President believes to be unconstitutional. Presidents are elected to 5-year-terms although there exists a two-term-limit.
+
+Germany is divided into eleven separate states, each of which have their own governments with some responsibilities. Unlike the Weimar Republic, there is no large power concentration on a singular state.
 
 @weimar_timeline
 go-to: menu
 
-= Timeline of the SPD and the Republic (until 1928)
+= Timeline of the SPD and the Republic (until 1949)
 
 **1875**: The SPD is formed as a merger of the General German Workers' Association, founded by Ferdinand Lassalle, and the Social Democratic Workers' Party of Germany, led by Wilhelm Liebknecht and August Bebel. Eventually, the SPD grows to become the largest party in the German Empire.
 
@@ -58,7 +62,49 @@ go-to: menu
 
 **1925**:  President Friedrich Ebert dies, and new presidential elections are held, leading to the narrow election of Paul von Hindenburg in the second round. Hindenburg is a war hero and a right-wing reactionary. The SPD adopts the Heidelberg Program as its party platform. The Locarno Treaties are signed, which confirmed Germany's post-war western borders.
 
-**1926**: A referendum on the expropriation of the princes, supported by the SPD and KPD, fails.
+**1926**: The Hans Luther (I) government falls over a debate over the national flag, being replaced by former Chancellor Wilhelm Marx (Z). Germany joins the League of Nations and Foreign Minister Gustav Stresemann (DVP) is awarded the Nobel Peace Prize alongside French Prime Minister Aristide Briand (PRS) for the Locarno treaties. A referendum on the expropriation of the princes, supported by the SPD and KPD, fails. Former Chancellor Philipp Scheidemann (SPD) exposes a plot between cooperation between the Reichswehr and the Soviet Red Army.
+
+**1927**: National unemployment insurance comes into effect. The Inter-Allied Rhineland High Commission leaves the Rhineland.
+
+**1928**: After a dispute over a school law, the Wilhelm Marx (Z) Cabinet resigns, in the following election the former Chancellor Hermann Müller (SPD) forms a government. Foreign Minister Gustav Stresemann (DVP) signs the Kellogg–Briand Pact, denouncing wars of aggression.
+
+**1929**: Blutmai (Bloody May) takes the lives of 30 KPD demonstrators further escalating tensions among the Left. Foreign Minister Gustav Stresemann (DVP) dies shortly before the New York Stock Market Crash.
+
+**1930**: Struggling from the Great Depression, the Hermann Müller (SPD) cabinet resigns. With no majority in the Bundestag, President Paul von Hindenburg (I) orders the formation of a presidential cabinet under Heinrich Brüning (Z). The last Allied troops leave the Rhineland.
+
+**1931**: Further bank closures prompted American President Herbert Hoover (R) to pause reparation costs, being met with resistance from France and Britain. The DNVP, the NSDAP and the Stahlhelm form the Harzburg Front, a political alliance aimed at overthrowing German democracy.
+
+**1932**: President Paul von Hindenburg (I) is re-elected as President, shortly thereafter replacing Chancellor Heinrich Brüning (Z) with Reichkommissar Franz von Papen (I), who had recently launched a coup in Prussia (Preußenschlag) with support of Hindenburg. Papen was pressured to resign shortly after, leading to Hindenburg appointing Reichskommissar of Prussia Kurt von Schleicher (I).
+
+**1933**: Chancellor Schleicher (I) is pressured to resign two months into his term, replaced by Adolf Hitler (NSDAP). The efforts of the SPD to preserve German democracy had ultimately failed. A fire at the Reichstag bring President Hindenburg to override constitutional rights, a month later the Enabling Act passes marking the end of German democracy. The SPD would banned and its members arrested or killed shortly thereafter.
+
+**1934**: Hitler purges the head of the Sturmabteilung (SA) Ernst Röhm and Gregor Strasser in the Night of the Long Knives. President Hindenburg (I) dies from lung cancer, enabling Hitler to merge the office of the Chancellor and President into one.
+
+**1935**: Hitler publicly announces German re-armanent, in direct violation of the Treaty of Versailles.
+
+**1936**: The Wehrmacht marches into the demilitarized Rhineland, with both France and the United Kingdom in diplomatic protest.
+
+**1938**: German forces march into Austria, annexing the country. In November, the SA and NSDAP members begin their nationwide pogrom against Jews, burning businesses and synagogues in the process.
+
+**1939**: Hitler marches into Poland, officially beginning the Second World War. The previously signed Molotov-Ribbentrop-Pact with the Soviets takes effect with the Soviets marching into Poland.
+
+**1940**: Germany invades Denmark, Norway, the Benelux states as well as France.
+
+**1941**: Germany marches into Yugoslavia and Greece, before turning its eyes on the Soviets.
+
+**1942**: The Wannsee Conference outlines the construction of extermination camps, marking the beginning of the Holocaust, the single deadliest genocide in human history.
+
+**1943**: Germany loses the Battle of Stalingrad, turning the tides of the war against the Nazis.
+
+**1944**: Allied troops land on the beaches of Normandy, restarting the Western Front.
+
+**1945**: Adolf Hitler commits suicide in his bunker, with Germany surrendering a week later. During the Potsdam Conference, Prussia would be split between Poland and the Soviets, while also creating four occupation zones. The first post-war political parties would be (re)formed, most noteably the Christian Democratic Union (CDU).
+
+**1946**: The Social Democratic Party of Germany is refounded.
+
+**1948**: Ludwig Erhard (CDU) introduces the Deutsche Mark (DM) as a post-war currency. The Soviets block access to West Berlin for the West, leading to the Allies flying in supply instead.
+
+**1949** On the 23rd of May, the British, French and American zones unite into the Federal Republic of Germany.
 
 @curr_gov
 go-to: cabinet if spd_in_government; menu if not spd_in_government
@@ -116,6 +162,14 @@ Foreign: [+ foreign_minister_party +]
 Reichswehr: [+ reichswehr_minister_party +]
 
 Agriculture: [+ agriculture_minister_party +]
+
+Transport: [+ transport_minister_party +]
+
+Housing: [+ housing_minister_party +]
+
+Displaced Persons: [+ displaced_persons_minister_party +]
+
+All-German Affairs: [+ all_german_affairs_minister_party +]
 
 
 @demographics
